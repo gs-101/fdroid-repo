@@ -58,7 +58,7 @@
 
 # Canonical URL of the repository, needs to end in /repo. Is is used to identity
 # the repo in the client, as well.
-repo_url: https://theviber707.github.io/fdroid-repo/repo
+repo_url: https://gs-101.github.io/fdroid-repo/repo
 #
 # Base URL for per-package pages on the website of this repo,
 # i.e. https://f-droid.org/packages/<appid>/ This should be accessible
@@ -66,9 +66,9 @@ repo_url: https://theviber707.github.io/fdroid-repo/repo
 # feature.
 # repo_web_base_url: https://example.com/packages/
 #
-repo_name: The Viber
+repo_name: gs-101
 repo_description: >-
-  Vibe-coded android apps.
+  gs-101's Android apps.
 # As above, but for the archive repo.
 #
 # archive_url: https://example.com/fdroid/archive

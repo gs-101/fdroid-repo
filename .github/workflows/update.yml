@@ -25,7 +25,7 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           APPS=(
-            "theviber707/listentube"
+            "gs-101/listentube"
           )
           TAG="${{ github.event.client_payload.tag }}"
           REPO="${{ github.event.client_payload.repo }}"
